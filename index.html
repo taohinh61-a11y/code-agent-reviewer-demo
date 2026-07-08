@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Code Agent Reviewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Demo nhóm Code / AI Agent</p>
+      <h1>Mini Code Agent Reviewer</h1>
+      <p class="lead">Mô phỏng nhiều agent cùng phân tích một yêu cầu lập trình, sinh code mẫu, kiểm tra lỗi và cảnh báo bảo mật. Demo chạy hoàn toàn bằng HTML/CSS/JavaScript, không cần API.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel input-panel">
+        <h2>1. Nhập yêu cầu</h2>
+        <p class="hint">Ví dụ: “Tạo form đăng nhập bằng HTML/CSS/JS”</p>
+        <textarea id="requirement" rows="7">Tạo form đăng nhập bằng HTML, CSS và JavaScript. Có ô email, mật khẩu, nút đăng nhập và kiểm tra dữ liệu nhập.</textarea>
+        <div class="actions">
+          <button id="runBtn">Chạy mô phỏng agent</button>
+          <button id="sampleBtn" class="secondary">Đổi ví dụ</button>
+        </div>
+      </div>
+
+      <div class="panel summary-panel">
+        <h2>2. Kết quả tổng quan</h2>
+        <div id="summary" class="summary-card">Nhấn “Chạy mô phỏng agent” để xem quy trình xử lý.</div>
+      </div>
+    </section>
+
+    <section class="agents" id="agents"></section>
+
+    <section class="panel code-panel">
+      <div class="code-header">
+        <h2>3. Code mẫu do CodeAgent đề xuất</h2>
+        <button id="copyBtn" class="secondary">Copy code</button>
+      </div>
+      <pre><code id="codeOutput">// Code sẽ hiển thị tại đây sau khi chạy mô phỏng.</code></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
