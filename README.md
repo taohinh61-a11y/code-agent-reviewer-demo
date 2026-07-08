@@ -20,13 +20,6 @@ Dự án mô phỏng quy trình nhiều AI Agent cùng xử lý một yêu cầu
 - Không cần API
 - Không cần backend
 
-## Cách chạy
-
-1. Mở thư mục dự án bằng VS Code.
-2. Mở file `index.html` bằng trình duyệt.
-3. Nhập yêu cầu lập trình.
-4. Bấm “Chạy mô phỏng agent”.
-
 ## Ý nghĩa báo cáo
 
 Demo không nhằm thay thế AI thật. Mục tiêu là minh họa cách tư duy AI Agent hoạt động: chia vai trò, xử lý theo bước, kiểm tra logic và kiểm soát rủi ro bảo mật.
